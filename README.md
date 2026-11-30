@@ -9,6 +9,12 @@ AI Automation Engineer from Benghazi, Libya. I build LLM-powered apps, AI agents
 
 ## ⭐ Projects
 
+**[DealScout AI](https://github.com/medobaja/dealscout-ai)**: an AI agent that researches potential buyers for a company, scores them with an LLM, and keeps a human in the loop.
+- Web research (Wikipedia + Google News), with structured outputs from Gemini or Claude and Pydantic validation.
+- Retries, model fallback and a prompt-injection defense.
+- Human review screen (Streamlit) with an audit trail.
+- Evals: 88% exact tier accuracy, 100% within one tier, injection resisted. 53 tests and CI.
+
 **[IdeaHub](https://github.com/medobaja/ideahub)**: an AI recommender that helps students choose a graduation project.
 - Matches student profiles to 360+ real ideas with multilingual embeddings and pgvector, in Arabic or English.
 - Explains each pick with Gemini, and falls back safely if the API is down.
