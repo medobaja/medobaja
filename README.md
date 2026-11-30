@@ -13,6 +13,7 @@ AI Automation Engineer from Benghazi, Libya. I build LLM-powered apps, AI agents
 - Web research (Wikipedia + Google News), with structured outputs from Gemini or Claude and Pydantic validation.
 - Retries, model fallback and a prompt-injection defense.
 - Human review screen (Streamlit) with an audit trail.
+- MCP server: Claude can list runs, research and score buyers, and record your decisions, using read and write tools marked for safety.
 - Evals: 88% exact tier accuracy, 100% within one tier, injection resisted. 53 tests and CI.
 
 **[IdeaHub](https://github.com/medobaja/ideahub)**: an AI recommender that helps students choose a graduation project.
